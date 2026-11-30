@@ -53,6 +53,7 @@ A curated list of awesome companies that offer their tools and services for free
 - [Greenkeeper](https://greenkeeper.io/) - Automated dependency management for NPM packages (on GitHub).
 - [pyup.io](https://pyup.io/) - Python dependency management.
 - [Snyk](https://snyk.io/) - Continuous dependency vulnerability assessment.
+- [Stackurity](https://stackurity.ai/open-source.html) `requires-approval` - Vulnerability and end-of-life monitoring of dependencies in public GitHub repositories.
 - [Tachikoma.io](http://tachikoma.io/) - Dependency update as a service.
 
 ## Documentation
