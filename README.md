@@ -78,6 +78,7 @@ A curated list of awesome companies that offer their tools and services for free
 
 ## Monitoring
 
+- [12happy](https://www.12hpy.com/open-source) `requires-approval` - Uptime monitoring and hosted status pages.
 - [Healthchecks.io](https://healthchecks.io/) `requires-approval` - Cron job monitoring.
 - [WebGazer](https://www.webgazer.io) `requires-approval` - Uptime and cron job monitoring with hosted status pages.
 
