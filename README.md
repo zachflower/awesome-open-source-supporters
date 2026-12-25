@@ -100,6 +100,7 @@ A curated list of awesome companies that offer their tools and services for free
 ## Miscellaneous
 
 - [Algolia](https://www.algolia.com/for-open-source/) - `requires-approval` Search as a service API.
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat workspace offering unlimited servers, channels, and human members free forever with optional local coding agent support.
 - [Atlassian](https://www.atlassian.com/software/views/open-source-license-request) `requires-approval` - Productivity tools for teams (Jira, Confluence, Bamboo, HipChat).
 - [Auth0](https://auth0.com/) `requires-approval` - SSO & token-based authentication.
 - [BrowserStack](https://www.browserstack.com/) `requires-approval` - Cross-browser testing tool.
@@ -119,7 +120,6 @@ A curated list of awesome companies that offer their tools and services for free
 - [testmail.app](https://testmail.app/) `requires-approval` - Automate end-to-end email tests with unlimited mailboxes and a GraphQL API.
 - [Transloadit](https://transloadit.com/) `requires-approval` - API for file uploading & encoding.
 - [Zulip](https://zulip.com) `requires-approval` - Chat for distributed teams.
-
 ## Contributing
 
 Please see the [contributor guidelines](.github/CONTRIBUTING.md) and [code of conduct](.github/CODE-OF-CONDUCT.md) for details.
