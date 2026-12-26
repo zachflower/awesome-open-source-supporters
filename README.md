@@ -79,6 +79,7 @@ A curated list of awesome companies that offer their tools and services for free
 ## Monitoring
 
 - [Healthchecks.io](https://healthchecks.io/) `requires-approval` - Cron job monitoring.
+- [Pathly](https://pathlyhq.com/en/free-for-nonprofits-and-open-source) `requires-approval` - Browser monitoring of sign-up, login and form journeys, with a screenshot when a step breaks.
 - [WebGazer](https://www.webgazer.io) `requires-approval` - Uptime and cron job monitoring with hosted status pages.
 
 ## Localization
