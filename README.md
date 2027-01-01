@@ -114,6 +114,7 @@ A curated list of awesome companies that offer their tools and services for free
 - [Mailtrap](https://mailtrap.io/) `requires-approval` - Fake SMTP testing server.
 - [Netlify](https://www.netlify.com) `requires-approval` - Hosting for static sites.
 - [Seqora](https://seqora.dev/education/) `requires-approval` `non-commercial` - Free one-year Pro licence of the Seqora database client for maintainers of active open-source projects.
+- [Simafri](https://www.simafri.com/en/free-vps-for-open-source-projects/) `requires-approval` - Managed VPS sized by GitHub stars (from 0.5 vCPU, 512 MB RAM and 5 GB NVMe to 2 vCPU, 4 GB and 30 GB) with monitoring, system updates and nightly backups, free for active open source projects with 200+ stars, in return for a short paragraph in the README and on the project's site saying that Simafri hosts it.
 - [Sourcegraph](https://sourcegraph.com/) - Smart source code transparency.
 - [Siteleaf](https://www.siteleaf.com/) - CMS for static sites.
 - [testmail.app](https://testmail.app/) `requires-approval` - Automate end-to-end email tests with unlimited mailboxes and a GraphQL API.
