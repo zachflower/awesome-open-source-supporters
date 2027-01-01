@@ -75,6 +75,7 @@ A curated list of awesome companies that offer their tools and services for free
 
 - [ZenHub](https://www.zenhub.com/) - Agile GitHub project management.
 - [Zube](https://zube.io/) - Project management for GitHub issues.
+- [Feedvote](https://feedvote.app/open-source) - Free Business plan for open-source projects (500+ GitHub stars) for public feedback boards, roadmaps, and changelogs synced with GitHub Issues.
 
 ## Monitoring
 
